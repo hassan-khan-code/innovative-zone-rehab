@@ -5239,18 +5239,18 @@
         // Build table header
         let headerHTML = `
             <th class="px-4 py-3 text-left text-xs font-bold text-teal-900 uppercase tracking-wider sticky left-0 bg-teal-50 z-10" style="min-width: 150px;">Name</th>
-            <th class="px-4 py-3 text-center text-xs font-bold text-teal-900 uppercase tracking-wider" style="min-width: 120px;">Old Balance</th>
+            <th class="px-4 py-3 text-center text-xs font-bold uppercase tracking-wider" style="min-width: 120px;">Old Balance</th>
           `;
 
         // Add day columns (1 to 28/29/30/31)
         for (let day = 1; day <= data.daysInMonth; day++) {
-          headerHTML += `<th class="px-3 py-3 text-center text-xs font-bold text-teal-900 uppercase" style="min-width: 60px;">${day}</th>`;
+          headerHTML += `<th class="px-3 py-3 text-center text-xs font-bold uppercase" style="min-width: 60px;">${day}</th>`;
         }
 
         headerHTML += `
-            <th class="px-4 py-3 text-center text-xs font-bold text-teal-900 uppercase tracking-wider" style="min-width: 100px;">Other</th>
-            <th class="px-4 py-3 text-center text-xs font-bold text-teal-900 uppercase tracking-wider bg-teal-100" style="min-width: 120px;">Month Total</th>
-            <th class="px-4 py-3 text-center text-xs font-bold text-teal-900 uppercase tracking-wider bg-teal-100" style="min-width: 120px;">Total</th>
+            <th class="px-4 py-3 text-center text-xs font-bold uppercase tracking-wider" style="min-width: 100px;">Other</th>
+            <th class="px-4 py-3 text-center text-xs font-bold uppercase tracking-wider bg-teal-100" style="min-width: 120px;">Month Total</th>
+            <th class="px-4 py-3 text-center text-xs font-bold uppercase tracking-wider bg-teal-100" style="min-width: 120px;">Total</th>
           `;
 
         tableHeader.innerHTML = headerHTML;
